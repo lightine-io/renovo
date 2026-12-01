@@ -6,7 +6,7 @@ kotlin = "2.4.21"
 agp = "9.4.1"
 spotless = "8.10.4"
 ktlint = "1.8.0"
-dokka = "2.2.0"
+dokka = "2.3.0"
 maven-publish = "0.37.0"
 binary-compatibility-validator = "0.18.2"
 
